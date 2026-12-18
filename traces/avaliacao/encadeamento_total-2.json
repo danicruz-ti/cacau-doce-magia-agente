@@ -1,20 +1,20 @@
 {
-  "trace_id": "3250deb6",
+  "trace_id": "21ecbf18",
   "modelo": "claude-haiku-5-5",
   "pergunta": "Quero 2 tabletes Bendito Cacao Dark Milk 55%. Quanto fica o total?",
   "estado_final": "concluiu",
   "uso": {
     "chamadas_ao_modelo": 3,
-    "tokens_entrada": 8595,
-    "tokens_saida": 337
+    "tokens_entrada": 9069,
+    "tokens_saida": 415
   },
   "eventos": [
     {
       "tipo": "modelo",
       "volta": 1,
-      "segundos": 0.7680203914642334,
+      "segundos": 0.7819831371307373,
       "pediu": true,
-      "tokens_entrada": 2603,
+      "tokens_entrada": 2761,
       "tokens_saida": 91,
       "texto": ""
     },
@@ -28,15 +28,15 @@
       },
       "resultado": "{\"produtos\": [{\"codigo\": \"7896986278754\", \"descricao\": \"Tablete Bendito Cacao Dark Milk 55% 100g\", \"categoria\": \"Tablete\", \"preco_venda\": \"R$ 29,99\", \"disponibilidade\": \"3 unidade(s)\", \"atende_quantidade\": true, \"pode_vender\": true}], \"fonte_estoque\": \"cadastro do SCV, foto de 03/12/2026\"}",
       "tamanho_resultado": 156,
-      "segundos": 0.2318859100341797,
+      "segundos": 0.2144947052001953,
       "aprovacao": null
     },
     {
       "tipo": "modelo",
       "volta": 2,
-      "segundos": 0.6616041660308838,
+      "segundos": 1.1113197803497314,
       "pediu": true,
-      "tokens_entrada": 2847,
+      "tokens_entrada": 3005,
       "tokens_saida": 102,
       "texto": ""
     },
@@ -55,17 +55,17 @@
       },
       "resultado": "{\"pode_registrar\": true, \"itens\": [{\"codigo\": \"7896986278754\", \"descricao\": \"Tablete Bendito Cacao Dark Milk 55% 100g\", \"quantidade\": 2, \"preco_unitario\": \"R$ 29,99\", \"total_item\": \"R$ 59,98\"}], \"subtotal\": \"R$ 59,98\", \"desconto\": \"R$ 0,00\", \"total\": \"R$ 59,98\", \"proximo_passo\": \"Mostre este resumo ao cliente e peça a confirmação explícita antes de chamar registrar_pedido.\"}",
       "tamanho_resultado": 199,
-      "segundos": 0.24044513702392578,
+      "segundos": 0.22317290306091309,
       "aprovacao": null
     },
     {
       "tipo": "modelo",
       "volta": 3,
-      "segundos": 1.1851880550384521,
+      "segundos": 1.286087989807129,
       "pediu": false,
-      "tokens_entrada": 3145,
-      "tokens_saida": 144,
-      "texto": "Temos o Tablete Bendito Cacao Dark Milk 55% 100g (3 unidades no último levantamento). Para 2 unidades, o total fica:\n\n- 2 x R$ 29,99 = **R$ 59,98**\n\nQuer registrar o pedido? Se sim, me diga seu nome e a forma de pagamento (Pix, débito, crédito ou dinheiro) e me confirme com um \"sim\"."
+      "tokens_entrada": 3303,
+      "tokens_saida": 222,
+      "texto": "Temos o Tablete Bendito Cacao Dark Milk 55% 100g disponível: 3 unidades no último levantamento (cadastro de 03/12/2026).\n\nResumo do pedido:\n- 2 x Tablete Bendito Cacao Dark Milk 55% 100g (R$ 29,99 cada): R$ 59,98\n- Desconto: R$ 0,00\n- **Total: R$ 59,98**\n\nPara registrar o pedido, preciso de:\n1. Seu nome.\n2. Forma de pagamento: Pix, débito, crédito ou dinheiro.\n3. Seu \"sim\" para confirmar o pedido."
     }
   ],
   "historico_final": null

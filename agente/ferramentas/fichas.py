@@ -81,8 +81,11 @@ CARDAPIO = [
                 "itens": _ITENS,
                 "forma_pagamento": {"type": "string", "enum": ["pix", "debito", "credito", "dinheiro"]},
                 "desconto_percentual": _DESCONTO,
+                "motivo": {"type": "string", "description": (
+                    "Por que registrar agora, em uma frase, para a pessoa da equipe que aprova. "
+                    "Ex.: 'A cliente confirmou com sim o resumo de R$ 38,32 no pix.'")},
             },
-            "required": ["cliente", "itens", "forma_pagamento"],
+            "required": ["cliente", "itens", "forma_pagamento", "motivo"],
         },
     },
 ]

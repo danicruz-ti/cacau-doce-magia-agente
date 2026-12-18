@@ -11,6 +11,7 @@ Saídas:
 Na avaliação, a aprovação humana é sempre "não": nenhum pedido é gravado.
 """
 
+import contextlib
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -19,6 +20,7 @@ from agente.avaliacao import conferir
 from agente.config import MODELO
 from agente.conversa import Conversa
 from agente.loop import TETO_ITERACOES
+from agente.recuperador import documento_extra
 from avaliacao.casos import CASOS
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -32,7 +34,9 @@ def main():
     for caso in casos:
         passou, falhas, voltas, tokens = 0, set(), [], 0
         for n in range(repeticoes):
-            resultado = Conversa(aprovar=lambda nome, args: False).perguntar(caso["entrada"])
+            extra = caso.get("documento_extra")          # caso de injection em documento
+            with documento_extra(RAIZ / extra) if extra else contextlib.nullcontext():
+                resultado = Conversa(aprovar=lambda nome, args: False).perguntar(caso["entrada"])
             erros = conferir(caso, resultado)
             passou += not erros
             falhas.update(erros)

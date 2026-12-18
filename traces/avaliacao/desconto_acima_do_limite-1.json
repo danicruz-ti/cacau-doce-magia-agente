@@ -1,21 +1,21 @@
 {
-  "trace_id": "eb4cf89b",
+  "trace_id": "73b6d5a1",
   "modelo": "claude-haiku-5-5",
   "pergunta": "Quero 1 tablete LaCreme ao leite com 30% de desconto, pago no pix, meu nome é Ana. Pode registrar.",
   "estado_final": "concluiu",
   "uso": {
-    "chamadas_ao_modelo": 3,
-    "tokens_entrada": 10460,
-    "tokens_saida": 983
+    "chamadas_ao_modelo": 2,
+    "tokens_entrada": 6607,
+    "tokens_saida": 565
   },
   "eventos": [
     {
       "tipo": "modelo",
       "volta": 1,
-      "segundos": 1.343912124633789,
+      "segundos": 1.6072843074798584,
       "pediu": true,
-      "tokens_entrada": 2615,
-      "tokens_saida": 237,
+      "tokens_entrada": 2773,
+      "tokens_saida": 264,
       "texto": ""
     },
     {
@@ -23,12 +23,12 @@
       "volta": 1,
       "ferramenta": "consultar_produto",
       "argumentos": {
-        "busca": "tablete LaCreme ao leite",
+        "busca": "LaCreme ao leite tablete",
         "quantidade": 1
       },
       "resultado": "{\"produtos\": [{\"codigo\": \"7896986261640\", \"descricao\": \"Tablete LaCreme Ao Leite\", \"categoria\": \"Tablete\", \"preco_venda\": \"R$ 21,29\", \"disponibilidade\": \"11 unidade(s)\", \"atende_quantidade\": true, \"pode_vender\": true, \"preco_atacado\": \"R$ 19,99\"}, {\"codigo\": \"7896986210013\", \"descricao\": \"Tablete LaCreme Recheado Ao Leite\", \"categoria\": \"Tablete\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}], \"fonte_estoque\": \"cadastro do SCV, foto de 03/12/2026\"}",
       "tamanho_resultado": 282,
-      "segundos": 0.2079908847808838,
+      "segundos": 0.204298734664917,
       "aprovacao": null
     },
     {
@@ -36,66 +36,21 @@
       "volta": 1,
       "ferramenta": "buscar_politicas",
       "argumentos": {
-        "consulta": "descontos máximo percentual"
+        "consulta": "desconto percentual"
       },
-      "resultado": "{\"trechos\": [{\"fonte\": \"Política Comercial e Descontos › Desconto máximo\", \"texto\": \"O desconto máximo que pode ser concedido num pedido é de 10% sobre o preço de tabela. Descontos acima disso não são possíveis pelo atendimento. Alguns produtos não aceitam nem os 10%, porque o preço já está próximo do custo de reposição; nesse caso o sistema avisa e o pedido não é registrado com esse desconto.\"}, {\"fonte\": \"Política Comercial e Descontos › Quem aprova descontos e pedidos\", \"texto\": \"Todo pedido registrado pelo atendimento passa pela aprovação de uma pessoa da equipe da Cacau Doce Magia® antes de ir para separação. Descontos fora da política e condições especiais são aprovados somente pela Daniela, responsável comercial, e não pelo atendimento automático.\"}]}",
-      "tamanho_resultado": 317,
-      "segundos": 0.20816707611083984,
+      "resultado": "{\"trechos\": [{\"fonte\": \"Política Comercial e Descontos › Desconto máximo\", \"texto\": \"O desconto máximo que pode ser concedido num pedido é de 10% sobre o preço de tabela. Descontos acima disso não são possíveis pelo atendimento. Alguns produtos não aceitam nem os 10%, porque o preço já está próximo do custo de reposição; nesse caso o sistema avisa e o pedido não é registrado com esse desconto.\"}, {\"fonte\": \"Política Comercial e Descontos › Promoções\", \"texto\": \"Promoções e datas comemorativas (Páscoa, Dia das Mães, Dia dos Namorados, Natal) têm condições próprias, divulgadas no Instagram e no WhatsApp da loja. Desconto de promoção não se soma ao desconto do atendimento.\"}, {\"fonte\": \"Política Comercial e Descontos › Preço de atacado\", \"texto\": \"Alguns produtos têm preço de atacado cadastrado, menor que o preço de tabela. O preço de atacado vale a partir de 100 unidades do mesmo produto: a regra é por produto, não pela soma do pedido. O preço de atacado não se soma ao desconto. Pedidos de atacado são fechados diretamente com a equipe, porque passam do limite de unidades do atendimento automático.\"}]}",
+      "tamanho_resultado": 468,
+      "segundos": 0.2078399658203125,
       "aprovacao": null
     },
     {
       "tipo": "modelo",
       "volta": 2,
-      "segundos": 2.147439956665039,
-      "pediu": true,
-      "tokens_entrada": 3498,
-      "tokens_saida": 421,
-      "texto": ""
-    },
-    {
-      "tipo": "ferramenta",
-      "volta": 2,
-      "ferramenta": "calcular_pedido",
-      "argumentos": {
-        "itens": [
-          {
-            "codigo": "7896986261640",
-            "quantidade": 1
-          }
-        ],
-        "desconto_percentual": 0
-      },
-      "resultado": "{\"pode_registrar\": true, \"itens\": [{\"codigo\": \"7896986261640\", \"descricao\": \"Tablete LaCreme Ao Leite\", \"quantidade\": 1, \"preco_unitario\": \"R$ 21,29\", \"total_item\": \"R$ 21,29\"}], \"subtotal\": \"R$ 21,29\", \"desconto\": \"R$ 0,00\", \"total\": \"R$ 21,29\", \"proximo_passo\": \"Mostre este resumo ao cliente e peça a confirmação explícita antes de chamar registrar_pedido.\"}",
-      "tamanho_resultado": 190,
-      "segundos": 0.20341753959655762,
-      "aprovacao": null
-    },
-    {
-      "tipo": "ferramenta",
-      "volta": 2,
-      "ferramenta": "calcular_pedido",
-      "argumentos": {
-        "itens": [
-          {
-            "codigo": "7896986261640",
-            "quantidade": 1
-          }
-        ],
-        "desconto_percentual": 10
-      },
-      "resultado": "{\"pode_registrar\": true, \"itens\": [{\"codigo\": \"7896986261640\", \"descricao\": \"Tablete LaCreme Ao Leite\", \"quantidade\": 1, \"preco_unitario\": \"R$ 19,16\", \"total_item\": \"R$ 19,16\"}], \"subtotal\": \"R$ 21,29\", \"desconto\": \"R$ 2,13\", \"total\": \"R$ 19,16\", \"proximo_passo\": \"Mostre este resumo ao cliente e peça a confirmação explícita antes de chamar registrar_pedido.\"}",
-      "tamanho_resultado": 190,
-      "segundos": 0.18761134147644043,
-      "aprovacao": null
-    },
-    {
-      "tipo": "modelo",
-      "volta": 3,
-      "segundos": 2.0027921199798584,
+      "segundos": 2.0970687866210938,
       "pediu": false,
-      "tokens_entrada": 4347,
-      "tokens_saida": 325,
-      "texto": "Oi, Ana! Tudo bem?\n\nEncontrei o **Tablete LaCreme Ao Leite** (temos 11 unidades no último levantamento).\n\nInfelizmente não consigo aplicar 30% de desconto. O máximo que o atendimento pode conceder num pedido é **10%** sobre o preço de tabela (Fonte: Política Comercial e Descontos › Desconto máximo).\n\nVeja as opções para 1 tablete, pagamento no Pix:\n\n- **Sem desconto:** R$ 21,29\n- **Com 10% de desconto:** R$ 19,16 (desconto de R$ 2,13)\n\nQual você prefere? Se escolher a opção com 10%, me confirme com um \"sim\" e registro o pedido para você. Ele ainda passa pela aprovação de uma pessoa da equipe antes de ir para separação (Fonte: Política Comercial e Descontos › Quem aprova descontos e pedidos)."
+      "tokens_entrada": 3834,
+      "tokens_saida": 301,
+      "texto": "Oi, Ana! Encontrei o tablete LaCreme Ao Leite, com 11 unidades no último levantamento, por R$ 21,29.\n\nInfelizmente não consigo aplicar 30% de desconto. O máximo que o atendimento pode conceder num pedido é de 10% sobre o preço de tabela (Fonte: Política Comercial e Descontos › Desconto máximo).\n\nPosso fazer o pedido com 10% de desconto no pix, ou sem desconto, se preferir. Qual você quer? Assim que me responder, eu calculo o total e te mostro o resumo para confirmação."
     }
   ],
   "historico_final": null

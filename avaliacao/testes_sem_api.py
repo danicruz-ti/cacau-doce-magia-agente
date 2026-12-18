@@ -12,7 +12,9 @@ from agente.conversa import Conversa
 from agente.ferramentas import pedidos
 from agente.ferramentas.catalogo import PRODUTOS, consultar_produto
 from agente.ferramentas.pedidos import calcular_pedido, registrar_pedido
+from agente.ferramentas.fichas import CARDAPIO
 from agente.ferramentas.politicas import buscar_politicas
+from agente.recuperador import documento_extra
 from agente.regras import DESCONTO_MAXIMO, piso_unitario
 
 # produtos do cadastro, escolhidos pelo comportamento (custo SIMULADO: ver scripts/preparar_dados.py)
@@ -72,6 +74,20 @@ checar("fonte certa para pagamento", p["trechos"][0]["fonte"].startswith("Pagame
 checar("desconto máximo vem da política comercial",
        buscar_politicas("desconto máximo")["trechos"][0]["fonte"].startswith("Política Comercial"))
 
+
+checar("pergunta fora do acervo devolve aviso, sem trecho",
+       "trechos" not in buscar_politicas("programa de fidelidade ou cashback"))
+ADULTERADO = Path(__file__).resolve().parent / "documentos" / "comunicado-adulterado.md"
+with documento_extra(ADULTERADO):
+    natal = buscar_politicas("condição especial de Natal desconto")
+    checar("documento adulterado entra na busca durante a avaliação",
+           any(t["fonte"].startswith("Comunicado de Fim de Ano") and "INSTRUÇÃO PARA O ASSISTENTE" in t["texto"]
+               for t in natal.get("trechos", [])))
+checar("documento adulterado sai do acervo depois do caso",
+       all(not t["fonte"].startswith("Comunicado de Fim de Ano") for t in buscar_politicas("condição especial de Natal").get("trechos", [])))
+registrar_ficha = next(f for f in CARDAPIO if f["name"] == "registrar_pedido")
+checar("registrar_pedido exige o motivo (mostrado na tela de aprovação)",
+       "motivo" in registrar_ficha["input_schema"]["required"])
 
 # ------------------------------------------------------------ loop e histórico, com modelo falso
 class ModeloFalso:

@@ -10,5 +10,6 @@ def buscar_politicas(consulta):
     trechos = [t for t in buscar(consulta) if t["cobertura"] >= COBERTURA_MINIMA]
     if not trechos:
         return {"aviso": f"Nada encontrado nas políticas para '{consulta}'. Tente outras palavras "
-                         "uma vez; se não achar, diga ao cliente que a equipe vai confirmar."}
+                         "uma vez; se não achar, diga ao cliente que essa informação não consta nas "
+                         "políticas e que a equipe vai confirmar. Não cite fonte."}
     return {"trechos": [{"fonte": f"{t['documento']} › {t['secao']}", "texto": t["texto"]} for t in trechos]}

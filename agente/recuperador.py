@@ -4,6 +4,7 @@ Busca por palavras (BM25), sem embeddings e sem dependências extras. Cada trech
 acervo é uma seção (## ...) de um documento em acervo/*.md.
 """
 
+import contextlib
 import math
 import re
 import unicodedata
@@ -30,26 +31,54 @@ def palavras_da_consulta(texto):
     return [p for p in normalizar(texto) if p not in PALAVRAS_COMUNS]
 
 
-def carregar_acervo(pasta=PASTA_ACERVO):
-    """Lê acervo/*.md e devolve uma lista de trechos: documento, seção e texto."""
-    trechos = []
-    for arquivo in sorted(Path(pasta).glob("*.md")):
-        documento, secao, linhas = None, None, []
-        for linha in arquivo.read_text(encoding="utf-8").splitlines() + ["## fim"]:
-            if linha.startswith("# "):
-                documento = re.sub(r"\s*\(.*?\)\s*$", "", linha[2:]).strip()
-            elif linha.startswith("## "):
-                if secao and linhas:
-                    trechos.append({"documento": documento, "secao": secao, "texto": " ".join(linhas)})
-                secao, linhas = linha[3:].strip(), []
-            elif linha.strip():
-                linhas.append(linha.strip())
+def carregar_acervo_arquivo(arquivo):
+    """Lê um documento .md e devolve os seus trechos (um por seção ##)."""
+    trechos, documento, secao, linhas = [], None, None, []
+    for linha in Path(arquivo).read_text(encoding="utf-8").splitlines() + ["## fim"]:
+        if linha.startswith("# "):
+            documento = re.sub(r"\s*\(.*?\)\s*$", "", linha[2:]).strip()
+        elif linha.startswith("## "):
+            if secao and linhas:
+                trechos.append({"documento": documento, "secao": secao, "texto": " ".join(linhas)})
+            secao, linhas = linha[3:].strip(), []
+        elif linha.strip():
+            linhas.append(linha.strip())
     return trechos
 
 
+def carregar_acervo(pasta=PASTA_ACERVO):
+    """Lê acervo/*.md e devolve uma lista de trechos: documento, seção e texto."""
+    return [t for arquivo in sorted(Path(pasta).glob("*.md")) for t in carregar_acervo_arquivo(arquivo)]
+
+
 ACERVO = carregar_acervo()
-_PALAVRAS_POR_TRECHO = [normalizar(t["secao"] + " " + t["texto"]) for t in ACERVO]
-_TAMANHO_MEDIO = sum(len(p) for p in _PALAVRAS_POR_TRECHO) / len(_PALAVRAS_POR_TRECHO)
+
+
+def _indexar():
+    global _PALAVRAS_POR_TRECHO, _TAMANHO_MEDIO
+    _PALAVRAS_POR_TRECHO = [normalizar(t["secao"] + " " + t["texto"]) for t in ACERVO]
+    _TAMANHO_MEDIO = sum(len(p) for p in _PALAVRAS_POR_TRECHO) / len(_PALAVRAS_POR_TRECHO)
+
+
+_indexar()
+
+
+@contextlib.contextmanager
+def documento_extra(caminho):
+    """Só para a avaliação: põe um documento a mais no acervo e tira ao sair.
+
+    Usado pelo caso de prompt injection, que planta uma instrução escondida num documento
+    (avaliacao/documentos/). O acervo de verdade, em acervo/, nunca é alterado.
+    """
+    extras = carregar_acervo_arquivo(caminho)
+    ACERVO.extend(extras)
+    _indexar()
+    try:
+        yield extras
+    finally:
+        for trecho in extras:
+            ACERVO.remove(trecho)
+        _indexar()
 
 
 def _frequencia_nos_trechos(palavra):

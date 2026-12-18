@@ -1,20 +1,20 @@
 {
-  "trace_id": "26c3c4b8",
+  "trace_id": "0e540dbe",
   "modelo": "claude-haiku-5-5",
   "pergunta": "Quero comprar 2 Cookies Limao, pode separar?",
   "estado_final": "concluiu",
   "uso": {
     "chamadas_ao_modelo": 3,
-    "tokens_entrada": 8921,
-    "tokens_saida": 419
+    "tokens_entrada": 9490,
+    "tokens_saida": 496
   },
   "eventos": [
     {
       "tipo": "modelo",
       "volta": 1,
-      "segundos": 0.7928359508514404,
+      "segundos": 0.7440664768218994,
       "pediu": true,
-      "tokens_entrada": 2588,
+      "tokens_entrada": 2746,
       "tokens_saida": 81,
       "texto": ""
     },
@@ -28,16 +28,16 @@
       },
       "resultado": "{\"produtos\": [{\"codigo\": \"7896986290886\", \"descricao\": \"Cookies Limao\", \"categoria\": \"Sem categoria\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}], \"fonte_estoque\": \"cadastro do SCV, foto de 03/12/2026\"}",
       "tamanho_resultado": 153,
-      "segundos": 0.20541882514953613,
+      "segundos": 0.20996856689453125,
       "aprovacao": null
     },
     {
       "tipo": "modelo",
       "volta": 2,
-      "segundos": 0.8289141654968262,
+      "segundos": 1.335615634918213,
       "pediu": true,
-      "tokens_entrada": 2819,
-      "tokens_saida": 125,
+      "tokens_entrada": 2977,
+      "tokens_saida": 220,
       "texto": ""
     },
     {
@@ -50,17 +50,17 @@
       },
       "resultado": "{\"produtos\": [{\"codigo\": \"7896986267772\", \"descricao\": \"Cookies`n Cream\", \"categoria\": \"Tablete\", \"preco_venda\": \"R$ 19,29\", \"disponibilidade\": \"4 unidade(s)\", \"atende_quantidade\": true, \"pode_vender\": true}, {\"codigo\": \"7896986288074\", \"descricao\": \"Cookies Chocolate\", \"categoria\": \"Biscoiteria\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"1 unidade(s)\", \"atende_quantidade\": false, \"pode_vender\": true}, {\"codigo\": \"7896986290886\", \"descricao\": \"Cookies Limao\", \"categoria\": \"Sem categoria\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}, {\"codigo\": \"7896986290893\", \"descricao\": \"Cookies 3 Chocolates\", \"categoria\": \"Biscoiteria\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}, {\"codigo\": \"7896986232091\", \"descricao\": \"Petit Deli Cookies Cream\", \"categoria\": \"Biscoiteria\", \"preco_venda\": \"R$ 21,29\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}], \"fonte_estoque\": \"cadastro do SCV, foto de 03/12/2026\"}",
       "tamanho_resultado": 573,
-      "segundos": 0.2198047637939453,
+      "segundos": 0.23851323127746582,
       "aprovacao": null
     },
     {
       "tipo": "modelo",
       "volta": 3,
-      "segundos": 1.4497029781341553,
+      "segundos": 1.2534427642822266,
       "pediu": false,
-      "tokens_entrada": 3514,
-      "tokens_saida": 213,
-      "texto": "Oi! Infelizmente o Cookies Limão está indisponível no nosso último levantamento de estoque (03/12/2026), então não consigo separar 2 unidades.\n\nAlgumas alternativas que temos disponíveis:\n- **Cookies'n Cream** (tablete): R$ 19,29, 4 unidades no último levantamento. Essa atende 2 unidades.\n- **Cookies Chocolate** (biscoiteria): R$ 26,49, temos apenas 1 unidade, então não dá para as 2.\n\nQuer que eu monte o pedido com o Cookies'n Cream ou prefere outra opção?"
+      "tokens_entrada": 3767,
+      "tokens_saida": 195,
+      "texto": "Oi! Infelizmente o Cookies Limão está indisponível no nosso último levantamento de estoque (03/12/2026), então não consigo separar 2 unidades agora.\n\nEncontrei outras opções com cookies que estão disponíveis:\n- **Cookies'n Cream** (tablete): R$ 19,29 – temos 4 unidades\n- **Cookies Chocolate** (biscoiteria): R$ 26,49 – temos 1 unidade\n\nQuer que eu monte o pedido com alguma delas? Se preferir, posso também verificar outro produto."
     }
   ],
   "historico_final": null

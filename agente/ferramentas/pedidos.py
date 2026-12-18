@@ -108,7 +108,7 @@ def _proximo_numero(pedidos):
     return f"PED-{len(pedidos) + 1:04d}"
 
 
-def registrar_pedido(cliente, itens, forma_pagamento, desconto_percentual=0):
+def registrar_pedido(cliente, itens, forma_pagamento, desconto_percentual=0, motivo=""):
     """Ferramenta SENSÍVEL: grava um pedido fictício. Revalida tudo antes de gravar."""
     resumo, problemas = _validar(itens, desconto_percentual)
     forma = _forma_valida(forma_pagamento)
@@ -127,6 +127,7 @@ def registrar_pedido(cliente, itens, forma_pagamento, desconto_percentual=0):
         "cliente": str(cliente).strip(),
         "forma_pagamento": forma,
         "desconto_percentual": float(desconto_percentual or 0),
+        "motivo": str(motivo or "").strip(),
         **resumo,
         "status": "FICTÍCIO - aguardando separação",
     }

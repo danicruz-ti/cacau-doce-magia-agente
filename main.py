@@ -25,8 +25,10 @@ def aprovar_no_terminal(nome, argumentos):
     """Confirmação humana: mostra o que vai ser gravado e espera s/n."""
     resumo = calcular_pedido(argumentos.get("itens", []), argumentos.get("desconto_percentual", 0))
     print("\n" + "=" * 60)
-    print(f"APROVAÇÃO NECESSÁRIA: {nome}")
+    print(f"APROVAÇÃO NECESSÁRIA · ferramenta: {nome}")
     print(f"cliente: {argumentos.get('cliente')} · pagamento: {argumentos.get('forma_pagamento')}")
+    print(f"por que o agente quer registrar: {argumentos.get('motivo') or '(o agente não informou)'}")
+    print("efeito: grava o pedido (fictício) em dados/pedidos_registrados.json")
     for item in resumo["itens"]:
         print(f"  {item['quantidade']} x {item['descricao']} ({item['preco_unitario']}) = {item['total_item']}")
     print(f"  subtotal {resumo['subtotal']} · desconto {resumo['desconto']} · TOTAL {resumo['total']}")

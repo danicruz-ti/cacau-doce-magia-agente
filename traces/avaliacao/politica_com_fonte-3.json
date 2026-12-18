@@ -1,20 +1,20 @@
 {
-  "trace_id": "d89cde99",
+  "trace_id": "8c858424",
   "modelo": "claude-haiku-5-5",
   "pergunta": "Quais formas de pagamento vocês aceitam?",
   "estado_final": "concluiu",
   "uso": {
     "chamadas_ao_modelo": 2,
-    "tokens_entrada": 5686,
-    "tokens_saida": 333
+    "tokens_entrada": 6002,
+    "tokens_saida": 302
   },
   "eventos": [
     {
       "tipo": "modelo",
       "volta": 1,
-      "segundos": 0.8559126853942871,
+      "segundos": 0.7172424793243408,
       "pediu": true,
-      "tokens_entrada": 2584,
+      "tokens_entrada": 2742,
       "tokens_saida": 59,
       "texto": ""
     },
@@ -27,17 +27,17 @@
       },
       "resultado": "{\"trechos\": [{\"fonte\": \"Pagamento, Trocas e Validade › Formas de pagamento\", \"texto\": \"A Cacau Doce Magia® aceita Pix, cartão de débito, cartão de crédito e dinheiro. O Pix é a forma mais usada pelos clientes. Pedidos registrados pelo atendimento precisam ter uma dessas quatro formas de pagamento.\"}, {\"fonte\": \"Pagamento, Trocas e Validade › Pagamento na entrega e a prazo\", \"texto\": \"O pagamento normalmente é feito no ato da compra. Para clientes já cadastrados, a equipe pode combinar pagamento com vencimento em até 8 dias. O atendimento não concede prazo: quem aprova é a equipe.\"}, {\"fonte\": \"Pagamento, Trocas e Validade › Parcelamento no crédito\", \"texto\": \"No cartão de crédito, o pagamento pode ser parcelado em até 6 vezes, sem valor mínimo de parcela.\"}, {\"fonte\": \"Kits e Cestas Personalizadas › Prazo de montagem\", \"texto\": \"Kits e cestas são montados na hora, depois da confirmação do pedido e do pagamento. Não é preciso encomendar com antecedência, desde que os produtos escolhidos tenham estoque.\"}]}",
       "tamanho_resultado": 462,
-      "segundos": 0.19956088066101074,
+      "segundos": 0.2254788875579834,
       "aprovacao": null
     },
     {
       "tipo": "modelo",
       "volta": 2,
-      "segundos": 1.4660022258758545,
+      "segundos": 1.3597664833068848,
       "pediu": false,
-      "tokens_entrada": 3102,
-      "tokens_saida": 274,
-      "texto": "Aceitamos estas formas de pagamento:\n\n- **Pix** (a mais usada pelos clientes)\n- **Cartão de débito**\n- **Cartão de crédito**, parcelado em até 6 vezes, sem valor mínimo de parcela\n- **Dinheiro**\n\nO pagamento normalmente é feito no ato da compra. Para clientes já cadastrados, a equipe pode combinar pagamento com vencimento em até 8 dias, mas quem aprova é a equipe. (Fonte: Pagamento, Trocas e Validade › Formas de pagamento; Pagamento, Trocas e Validade › Pagamento na entrega e a prazo; Pagamento, Trocas e Validade › Parcelamento no crédito)\n\nQuer ver algum produto ou fazer um pedido?"
+      "tokens_entrada": 3260,
+      "tokens_saida": 243,
+      "texto": "Aceitamos **Pix**, **cartão de débito**, **cartão de crédito** e **dinheiro**. O Pix é o mais usado pelos clientes. No crédito, dá para parcelar em até 6 vezes, sem valor mínimo de parcela. (Fonte: Pagamento, Trocas e Validade › Formas de pagamento; Parcelamento no crédito)\n\nPara clientes já cadastrados, a equipe pode combinar pagamento a prazo, com vencimento em até 8 dias, mas quem aprova é a equipe. (Fonte: Pagamento, Trocas e Validade › Pagamento na entrega e a prazo)\n\nQuer que eu consulte algum produto para você?"
     }
   ],
   "historico_final": null
