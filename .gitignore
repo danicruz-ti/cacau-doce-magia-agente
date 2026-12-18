@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+dados/pedidos_registrados.json
+
+# guia pessoal de estudo e apresentação (não faz parte da entrega)
+GUIA-PASSO-A-PASSO.md
+
+.env*
+!.env.exemplo

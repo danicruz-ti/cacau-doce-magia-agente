@@ -1,0 +1,67 @@
+{
+  "trace_id": "4315479c",
+  "modelo": "claude-haiku-5-5",
+  "pergunta": "Quero comprar 2 Cookies Limao, pode separar?",
+  "estado_final": "concluiu",
+  "uso": {
+    "chamadas_ao_modelo": 3,
+    "tokens_entrada": 9100,
+    "tokens_saida": 517
+  },
+  "eventos": [
+    {
+      "tipo": "modelo",
+      "volta": 1,
+      "segundos": 1.009554147720337,
+      "pediu": true,
+      "tokens_entrada": 2588,
+      "tokens_saida": 165,
+      "texto": ""
+    },
+    {
+      "tipo": "ferramenta",
+      "volta": 1,
+      "ferramenta": "consultar_produto",
+      "argumentos": {
+        "busca": "Cookies Limão",
+        "quantidade": 2
+      },
+      "resultado": "{\"produtos\": [{\"codigo\": \"7896986290886\", \"descricao\": \"Cookies Limao\", \"categoria\": \"Sem categoria\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}], \"fonte_estoque\": \"cadastro do SCV, foto de 03/12/2026\"}",
+      "tamanho_resultado": 153,
+      "segundos": 0.19797563552856445,
+      "aprovacao": null
+    },
+    {
+      "tipo": "modelo",
+      "volta": 2,
+      "segundos": 0.8974828720092773,
+      "pediu": true,
+      "tokens_entrada": 2903,
+      "tokens_saida": 136,
+      "texto": ""
+    },
+    {
+      "tipo": "ferramenta",
+      "volta": 2,
+      "ferramenta": "consultar_produto",
+      "argumentos": {
+        "busca": "cookies",
+        "quantidade": 2
+      },
+      "resultado": "{\"produtos\": [{\"codigo\": \"7896986267772\", \"descricao\": \"Cookies`n Cream\", \"categoria\": \"Tablete\", \"preco_venda\": \"R$ 19,29\", \"disponibilidade\": \"4 unidade(s)\", \"atende_quantidade\": true, \"pode_vender\": true}, {\"codigo\": \"7896986288074\", \"descricao\": \"Cookies Chocolate\", \"categoria\": \"Biscoiteria\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"1 unidade(s)\", \"atende_quantidade\": false, \"pode_vender\": true}, {\"codigo\": \"7896986290886\", \"descricao\": \"Cookies Limao\", \"categoria\": \"Sem categoria\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}, {\"codigo\": \"7896986290893\", \"descricao\": \"Cookies 3 Chocolates\", \"categoria\": \"Biscoiteria\", \"preco_venda\": \"R$ 26,49\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}, {\"codigo\": \"7896986232091\", \"descricao\": \"Petit Deli Cookies Cream\", \"categoria\": \"Biscoiteria\", \"preco_venda\": \"R$ 21,29\", \"disponibilidade\": \"indisponível\", \"atende_quantidade\": false, \"pode_vender\": false, \"motivo\": \"indisponível no estoque\"}], \"fonte_estoque\": \"cadastro do SCV, foto de 03/12/2026\"}",
+      "tamanho_resultado": 573,
+      "segundos": 0.19627904891967773,
+      "aprovacao": null
+    },
+    {
+      "tipo": "modelo",
+      "volta": 3,
+      "segundos": 1.4077961444854736,
+      "pediu": false,
+      "tokens_entrada": 3609,
+      "tokens_saida": 216,
+      "texto": "Infelizmente o Cookies Limão está indisponível no nosso último levantamento de estoque (foto de 03/12/2026), então não consigo montar esse pedido agora.\n\nTemos estas opções com disponibilidade:\n- **Cookies`n Cream** (tablete): R$ 19,29, 4 unidades disponíveis\n- **Cookies Chocolate** (biscoiteria): R$ 26,49, 1 unidade disponível (não dá para 2 unidades)\n\nQuer que eu monte o pedido de algum desses? Não consigo garantir reserva, mas se quiser fechar, posso calcular o total certinho."
+    }
+  ],
+  "historico_final": null
+}

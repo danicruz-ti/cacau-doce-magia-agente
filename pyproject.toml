@@ -1,0 +1,16 @@
+[project]
+name = "cacau-doce-magia-agente"
+version = "0.1.0"
+description = "Agente Comercial da Cacau Doce Magia® (projeto final ADA.Tech, módulo Agentes de IA)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic",
+    "python-dotenv",
+]
+
+[dependency-groups]
+# só para regenerar dados/produtos.csv a partir da planilha do SCV
+dados = [
+    "openpyxl",
+]

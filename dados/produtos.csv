@@ -1,0 +1,371 @@
+codigo,descricao,categoria,custo,preco_venda,preco_atacado,estoque_atual,estoque_minimo
+7896986269257,Bolsa As Meninas Superpoderosas Docinho,Acessórios,44.99,74.99,0.0,1,2
+7896986269233,Bolsa PPG Lindinha,Acessórios,44.99,74.99,0.0,5,2
+7896986295614,Cx Surpresa Ursinhos Carinhosos,Acessórios,13.79,22.99,0.0,0,5
+7898717912364,Hidratante Labial Sabor Pistache,Acessórios,0.0,23.49,0.0,0,1
+7896986275166,Kit Escova E Tiara,Acessórios,44.99,74.99,58.49,2,2
+9996366,Kit Meninas Poderosa,Acessórios,44.99,74.99,0.0,0,0
+7896986288746,Kit Pincéis Meninas Super Poderosas,Acessórios,59.99,99.99,0.0,0,1
+7896986288319,Maleta Da Patrulha Canina ( Skype),Acessórios,0.0,79.99,0.0,0,1
+9996369224,Porta Copos Chocolate,Acessórios,0.0,59.99,0.0,0,1
+7896986288869,Sacola Chocomostro Adamastror,Acessórios,19.19,31.99,0.0,1,1
+7896986288791,Sacola Chocomostro Claudete,Acessórios,19.19,31.99,31.98,2,1
+9996358,Xicara Interativa,Acessórios,0.0,59.99,0.0,1,1
+4894290303431,Chaveiro Do Woody,Acessórios Infantis,15.72,18.5,0.0,0,2
+9996356,Barrinha Diversas,Alimentos,4.19,6.99,0.0,10,0
+7896986271618,Biscoitos Harry Potter CacaoStones,Alimentos,0.0,69.99,0.0,1,1
+9996810,Bolinho De Carne Frito Cdm,Alimentos,6.0,10.0,0.0,10,2
+7896986290770,Caixa de Chocolates Angel,Alimentos,17.39,28.99,0.0,0,0
+7896986275197,Caixa de Chocolates Dreams,Alimentos,0.0,99.99,0.0,1,1
+99968101,Coxinha Req Frita Cdm,Alimentos,6.0,10.0,0.0,-1,2
+99968102,Coxinha Tradicional Frita Cdm,Alimentos,6.0,10.0,0.0,4,2
+7896986232145,Desejado Pistache,Alimentos,12.77,21.29,0.0,2,1
+99968103,Dogão Assado Cdm,Alimentos,6.0,10.0,0.0,5,2
+99968104,Enroladinho Presunto E Queijo Assado Cdm,Alimentos,6.0,10.0,0.0,5,2
+99968115,Esfiha Frango Cdm,Alimentos,6.0,10.0,0.0,-6,2
+999681045,Esfiha 2 Queijos Assada Cdm,Alimentos,6.0,10.0,0.0,4,2
+999681052,Esfiha De Carne Assada Cdm,Alimentos,6.0,10.0,0.0,-4,8
+7896986297274,Frutas,Alimentos,29.99,49.99,0.0,3,1
+999681122,Hambúrguao Especial Assado Cdm,Alimentos,7.2,12.0,0.0,-13,2
+99968112,Hambúrguao Mussarela Assado Cdm,Alimentos,6.0,10.0,0.0,2,2
+999681166,Kibe Frito Cdm,Alimentos,6.0,10.0,0.0,10,2
+7896986210259,laCreme Panettone,Alimentos,89.99,149.99,0.0,0,1
+7896986271595,Mickey Mouse Panetone,Alimentos,32.99,54.99,0.0,6,1
+7896986289361,Muitas em uma só.,Alimentos,0.0,11.99,0.0,0,0
+9996819,Panetone G,Alimentos,39.0,65.0,0.0,-1,1
+9996819650,Panetone P,Alimentos,9.0,15.0,0.0,-3,1
+999681906328,Panetone Sem Recheio,Alimentos,23.99,39.99,0.0,-5,1
+7896986298370,Panettone Brigadeiro,Alimentos,59.99,99.99,0.0,2,1
+7896986283291,Panettone Brigadeiro,Alimentos,53.99,89.99,0.0,6,1
+7896986298363,Panettone laCreme Trufado,Alimentos,65.99,109.99,0.0,0,0
+7896986248917,Panettone Mil Folhas,Alimentos,89.99,149.99,0.0,2,1
+7896986276620,Panettone Mil-Folhas Pistache,Alimentos,95.99,159.99,0.0,0,1
+7896986218651,Panettone Sabor de Brownie,Alimentos,59.99,99.99,0.0,0,0
+7896986243912,Panettone Trufado Mezz,Alimentos,59.99,99.99,0.0,0,1
+9996811669,Pao De Batata De Frango Assado Cdm,Alimentos,6.0,10.0,0.0,3,2
+99968116666,Pao De Batata Presunto E Queijo Assado Cdm,Alimentos,6.0,10.0,0.0,4,2
+9996821698239,Trufa de chocolate ao leite,Alimentos,7.79,12.99,0.0,0,0
+7898276971239,Casa Valduga Cabernet Sauvignon,Bebidas,26.83,44.72,0.0,2,1
+99968100,Coca Pet 200 Ml Cdm,Bebidas,2.1,3.5,0.0,24,5
+7898276971246,Espumante Casa Valduga,Bebidas,31.2,52.0,0.0,1,1
+99968116,Fanta Pet 200 Ml Cdm,Bebidas,2.1,3.5,0.0,12,0
+7898215159742,Piracanjuba laCreme Gold Cacau Show,Bebidas,5.99,9.99,0.0,1,2
+7896986292750,Biscoito ao Leite Harry Potter 100g,Biscoiteria,11.57,19.29,0.0,2,5
+7896986241345,Biscoito Banhado ao Leite 85g,Biscoiteria,0.0,16.99,0.0,0,1
+7896986280504,Biscoito Caramelizado,Biscoiteria,7.79,12.99,11.99,4,1
+7896986280467,Biscoito Cob Caramelizado 100g,Biscoiteria,10.97,18.29,0.0,0,0
+7896986233630,Bytes recheados com creme de Avelã,Biscoiteria,0.0,11.99,9.99,0,1
+7896986290893,Cookies 3 Chocolates,Biscoiteria,15.89,26.49,0.0,0,1
+7896986288074,Cookies Chocolate,Biscoiteria,15.89,26.49,0.0,1,1
+7896986232091,Petit Deli Cookies Cream,Biscoiteria,12.77,21.29,0.0,-3,2
+7896986232213,Petit Deli Majestoso,Biscoiteria,12.73,21.21,0.0,-1,1
+7896986290879,Wafer ao Leite Biscoiteria,Biscoiteria,0.0,23.49,0.0,3,1
+999119699,Wafer Bytes Sintonia Recheado 45g,Biscoiteria,7.19,11.99,0.0,2,2
+7896986292828,Wafer Cacau Leite 80g,Biscoiteria,0.0,19.99,0.0,4,1
+7896986279478,Wafer LaNut Avelã 80g,Biscoiteria,0.0,23.49,0.0,0,1
+7896986283260,Wafer LaNut Pistache,Biscoiteria,12.77,21.29,0.0,4,2
+7896986268557,Wafer Mil-Folhas 80g,Biscoiteria,11.57,19.29,0.0,0,2
+7896986290121,Wafer Recheado Limão,Biscoiteria,0.0,19.99,0.0,0,2
+7896986291197,Lata de Biscoitos Tradicionais Sortidos 280g,Biscoitos,52.19,86.99,0.0,1,0
+7896986284311,Bombons Recheados Brigadeiro,Bombons Recheados,19.19,31.99,0.0,1,1
+7896986225420,Bombons Recheados Sortidos 160g,Bombons Recheados,35.99,59.99,0.0,3,2
+7896986276170,Caixa Coração Bombons Amor Angel 120g,Bombons Recheados,55.24,64.99,0.0,1,2
+7896986211294,Caixa de chocolates Angel 185g,Bombons Recheados,47.99,79.99,0.0,1,2
+7896986285318,Caixa de Chocolates Sortidos 300 Gr,Bombons Recheados,70.19,116.99,0.0,1,0
+7896986259586,Caixa Garrafinhas de chocolate com Licor Drinks,Bombons Recheados,19.19,31.99,0.0,4,2
+9991199,Cartão De Dia Dos Namorados,Bombons Recheados,6.0,10.0,9.0,1,1
+7896986261732,Choco Monstros,Bombons Recheados,19.19,31.99,29.99,1,1
+7896986267529,Chocolate Monstro Tatoo,Bombons Recheados,19.19,31.99,0.0,3,2
+7896986264177,Cubo Bellas,Bombons Recheados,0.0,31.99,24.95,1,1
+7896986258848,Cx Bendito Cacao 170g,Bombons Recheados,41.99,69.99,0.0,1,1
+7896986292156,Cx Bless Avelã Zero Açúcar,Bombons Recheados,38.99,64.99,0.0,1,1
+7896986285271,Cx Bombons Sortidos M 160g,Bombons Recheados,0.0,89.99,0.0,2,2
+7896986288166,Cx Coração Angel 290g Bombons Sortidos,Bombons Recheados,77.99,129.99,0.0,0,1
+7896986289019,Cx de Bombons laCreme 260g,Bombons Recheados,65.99,109.99,99.99,-1,1
+7896986290749,Cx de chocolates Angel Cacau Show,Bombons Recheados,52.69,61.99,56.99,0,1
+7896986275876,Lata de Coração com Bombons Angel 100gr,Bombons Recheados,23.69,39.49,0.0,2,1
+7896986283666,Mini Show Gianduia,Bombons Recheados,25.79,42.99,0.0,2,1
+7896986291579,Mini Show Amendoin,Bombons Recheados,25.49,42.49,0.0,0,0
+7896986281747,Mini Show Natal,Bombons Recheados,25.49,42.49,0.0,2,4
+7896986282232,Mini Show Pistache 108g,Bombons Recheados,25.49,42.49,0.0,2,1
+7896986257339,Petit Deli Mil Folhas,Bombons Recheados,12.77,21.29,0.0,0,1
+7896986289576,Porta Joias com Bombons Doce de Leite e Avelã 162g,Bombons Recheados,59.99,99.99,89.99,2,1
+7896986288678,Caixa Carta Hogwarts Tabletes,Bombons Sortidos,53.99,89.99,74.99,4,1
+7896986280498,Caixa de Chocolates Sortidos,Bombons Sortidos,44.99,74.99,69.99,1,1
+7896986226892,Chocolates Recheados Sortidos Clássicos,Bombons Sortidos,23.69,39.49,36.99,1,1
+7896986225444,Clássicos Sortidos,Bombons Sortidos,50.99,84.99,0.0,3,1
+9996359,Card Com Lego,Brinquedo,0.0,39.99,0.0,12,5
+8652738329646,Fone Sem Fio Com Caixa Surpresa Sonic,Brinquedo,77.99,129.99,0.0,2,1
+7896986288494,Batmovel Trufas Kids,Brinquedos,44.99,74.99,0.0,1,2
+7896986231681,Cofre Cremilda laCreme Kids 140g,Brinquedos,35.99,59.99,54.99,1,2
+7896986271304,Copo Chocomonstros Claudete 760ml,Brinquedos,50.99,84.99,0.0,1,1
+9996368,Gogos Batman Ch,Brinquedos,11.99,19.99,0.0,8,1
+9991382,Kit Carros,Brinquedos,41.99,69.99,0.0,3,2
+99967981,Angel,Cesta Personalizada,0.0,119.99,0.0,-2,1
+999679,Cesta Chocomostro,Cesta Personalizada,0.0,149.99,0.0,1,1
+99967,Cesta Harry,Cesta Personalizada,0.0,210.0,0.0,1,1
+1003407,Cesta M Personalizada Cacau Show,Cesta Personalizada,146.22,243.7,0.0,0,0
+1003405,Cesta P Personalizada Cacau Show,Cesta Personalizada,96.0,160.0,0.0,0,0
+9996798,Cesta Pink,Cesta Personalizada,0.0,129.99,0.0,1,1
+789346474850,Cesta Presente Caldas,Cesta Personalizada,117.29,137.99,0.0,0,2
+789346474840,Cesta Presente Xícara Ursinho,Cesta Personalizada,83.99,139.99,0.0,2,1
+9996371,Cesta Ursinho Carinhohos,Cesta Personalizada,110.49,129.99,0.0,1,1
+99967983,Harry,Cesta Personalizada,0.0,189.99,0.0,0,1
+99967982,Harry Completo,Cesta Personalizada,0.0,199.99,0.0,0,1
+9996364,Chaveiro Chocolate,Chaveiros,0.0,15.0,0.0,5,0
+9996365,Chaveiro Chocolate P,Chaveiros,6.0,10.0,0.0,56,5
+9996374,Chaveiro Com Logo,Chaveiros,7.2,12.0,0.0,-3,1
+9991362,Chaveiro De Capivara P,Chaveiros,0.0,20.0,0.0,0,0
+4894290303448,Chaveiro Do Buzz,Chaveiros,17.0,20.0,0.0,0,2
+4894290299369,Chaveiro Do Lotso,Chaveiros,9.9,16.5,0.0,0,2
+4894290303554,Chaveiro Do Álien,Chaveiros,17.99,29.99,0.0,0,2
+9991329,Chaveiro Eu Te Amo,Chaveiros,0.0,39.99,0.0,1,1
+99963,Chaveiro Harry Potter,Chaveiros,5.99,9.99,0.0,7,10
+99963696767,Chaveiro Labubu,Chaveiros,0.0,9.99,0.0,2,1
+7892325469880,Chaveiro Tartaruga,Chaveiros,16.99,19.99,0.0,4,1
+9996,Chaveiro Trufa / Maia Barra,Chaveiros,8.5,10.0,0.0,8,1
+9996369899,Chocolatinhos,Chaveiros,0.0,19.99,0.0,2,1
+97,Mini Chaveiro De Dinossauro Diversos,Chaveiros,8.5,10.0,0.0,3,2
+98,Mini Chaveiros Capivara,Chaveiros,5.99,9.99,0.0,9,2
+7896986299384,Bendito Cacao Cupuaçu 55%,Chocolate,0.0,29.99,24.16,0,1
+7896986261817,Bombons Ao Leite Lanut Gianduia,Chocolate,25.79,42.99,0.0,0,2
+7896986288395,Caixa Surpresa Sonic,Chocolate,14.09,23.49,0.0,0,2
+7896986289583,Fondue de Chocolate,Chocolate,0.0,59.99,54.99,1,2
+7896986288418,Harry Potter Coleção e Monte o Cenário Icônico,Chocolate,0.0,23.49,0.0,6,1
+9991380,Lacreme 9g,Chocolate,2.27,3.79,2.49,20,1
+7896986289644,Lacreme Língua De Gato,Chocolate,13.37,22.29,0.0,0,2
+7896986299223,Lacreme Língua De Gato Mezzo,Chocolate,18.95,22.29,0.0,2,2
+72271148,Miau Blass Sem Lactose,Chocolate,14.69,24.49,0.0,2,1
+7896986233777,Miau Chocolate ao leite Miau,Chocolate,0.0,22.29,19.99,1,2
+7896986291418,Mini Show Lacreme Kids,Chocolate,25.49,42.49,0.0,2,1
+7896986251870,Minishow Blass Sem Lactose,Chocolate,25.49,42.49,0.0,2,1
+7896986255540,"Botão de Rosa ao Leite Angel 13,3g",Chocolates,13.79,22.99,0.0,10,5
+7896986279782,Caixa Bombons laCreme Mezzo 108g,Chocolates,25.79,42.99,0.0,0,2
+7896986290695,Caixa de bombons sortidos,Chocolates,101.39,168.99,0.0,4,1
+7896986220692,Chocolate Cacau Show Papai Noel,Chocolates,23.99,39.99,0.0,3,1
+7896986299377,LaCreme Língua de Gato,Chocolates,0.0,69.99,0.0,1,1
+7896986233784,Miau Chocolate ao leite e branco,Chocolates,0.0,29.99,0.0,-1,1
+78698261671,Mini Show Ao Leite 108g,Chocolates,32.29,37.99,0.0,0,2
+7896986261688,Mini Show Bendito Cacao 55%,Chocolates,25.79,42.99,0.0,1,2
+7896986297205,Panetone Gotas,Chocolates,42.49,49.99,0.0,3,1
+7896986271311,Copo Chocomonstros Ludovico 820ml,Copo,50.99,84.99,0.0,31,1
+9996369,Copo Harry Poter,Copo,35.99,59.99,0.0,2,1
+7896986291128,Copo Natalino Biscoiteria,Copo,0.0,59.99,0.0,2,1
+4894290047588,Copo Toy Stoty,Copo,0.0,49.99,0.0,1,1
+7896986275913,Copo Térmico Viagem Bege,Copo,50.99,84.99,79.99,0,0
+7896986275180,Lata Minnie,Copo,46.74,54.99,0.0,4,1
+7896986271557,Mickey Cacau Show,Copo,50.99,84.99,0.0,4,1
+7896986276927,Lata Biscoiteria Bege Sortidos 185g,Decoração,38.99,64.99,0.0,1,1
+99968092,Choco Monstros,Doces,0.0,79.65,0.0,0,0
+7896986288999,Mini Árvore,Doces,0.0,12.99,0.0,1,0
+9996821369854,Trufa de Chocolate ao Leite,Doces,11.04,12.99,0.0,4,1
+7896986275234,Trufa de chocolate ao leite,Doces,7.79,12.99,0.0,5,1
+7896986297281,Blass by Cacau Show Zero Adição de Açúcares,Drageado,23.69,39.49,0.0,1,2
+7896986296819,Bless Zero Edição Açúcar 150g,Drageado,0.01,39.49,0.0,4,2
+7896986279669,Bytes 3 Chocolates,Drageado,11.99,19.99,18.99,3,0
+7896986287664,Bytes Amendoim,Drageado,11.99,19.99,0.0,4,1
+7896986271113,Bytes Chocolate ao Leite Crocante,Drageado,11.99,19.99,0.0,1,1
+7896986277818,Bytes Chocolate ao Leite e Branco,Drageado,11.99,19.99,18.99,3,3
+7896986276316,Bytes Chocolate Branco Crocante,Drageado,11.99,19.99,18.99,1,2
+7896986206177,Bytes Flocos Crocantes,Drageado,16.99,19.99,17.99,-1,5
+7896986293092,Bytes Speculos Ao Leite,Drageado,11.99,19.99,0.0,1,1
+7896986269691,Bytes Uva Passas,Drageado,16.99,19.99,18.99,2,2
+7896986277351,Mini Cubo Angel Drageado Mezzo 70g,Drageado,12.77,21.29,0.0,1,5
+9996797,Bala Vita C Fregells,Esgotados!,2.1,3.5,0.0,0,0
+9936868,Halls 28g,Esgotados!,2.1,3.5,0.0,-12,0
+9996363,Mentos 20g - Pure Fresh Minispearmint,Esgotados!,4.14,6.9,0.0,0,0
+9996798888,Mentos 56g Pure Fresh,Esgotados!,10.14,16.9,0.0,0,0
+6,"Mentos Cxinha 24,1g",Esgotados!,0.0,3.5,0.0,12,5
+9996372,Paçoquinha 20g,Esgotados!,1.27,1.5,0.0,0,0
+7895800304228,Trident 8g Sem Açúcar,Esgotados!,2.1,3.5,0.0,0,0
+99962222,Evento Trufa BLESS,EVENTO,4.19,6.99,0.0,-36,0
+7896986292026,Garrafa Caldas Termica,Garrafas,0.0,109.99,0.0,5,1
+7896986275944,Garrafa Térmica Marrom Cacau Show,Garrafas,0.0,99.99,89.99,0,1
+7896986271601,Livro Monstruoso dos Monstros,Livros e Colecionáveis,65.99,109.99,0.0,3,1
+7896986218958,MonteBello Mousse Chocolate Marshmallow 90g,Montebelo,11.99,19.99,17.99,4,2
+7896986222894,Montebello Mousse de Maracujá,Montebelo,11.99,19.99,17.99,3,2
+7896986233845,MonteBello Tradicional Marshmallow 90g,Montebelo,11.99,19.99,17.99,2,2
+999681169,Abraço Natal,Natal,0.0,284.99,0.0,1,1
+99968116982,Abraço Quentinho,Natal,0.0,210.99,0.0,1,1
+7896986274558,Bombons Caramelo com Sal,Natal,17.39,28.99,0.0,2,1
+7896986276217,Bombons Sortidos,Natal,65.99,109.99,0.0,1,1
+7896986275463,Cacau Show Ursinhos Carinhosos,Natal,59.99,99.99,0.0,2,1
+7896986271410,Caixa de chocolates Dreams Boas Festas,Natal,55.24,64.99,0.0,1,1
+7896986285066,Caixa De Musica LaCreme Cacau Show,Natal,84.99,99.99,0.0,2,1
+7896986271540,Calendario Mickey e Amigos,Natal,95.99,159.99,0.0,1,1
+7896986292187,Chaveiro Cacau Show com boneco de chocolate,Natal,19.19,31.99,0.0,1,1
+7896986290084,Chocolate em formato de árvore de Natal Com Chavei,Natal,23.99,39.99,0.0,21,1
+7896986274022,Chocolate Natalino Cacau Show,Natal,23.69,39.49,0.0,0,1
+7896986257971,Chocolate Natalino Cacau Show 70g,Natal,16.79,27.99,0.0,0,1
+7893095631739,Natal Com Robson,Natal,39.59,65.99,0.0,1,1
+9996811,Natal Snoopy,Natal,0.0,65.99,0.0,1,1
+7896986241215,Snoopy Chaveiro,Natal,25.15,41.91,0.0,1,1
+7896986252679,Árvore De Natal 70g,Natal,11.99,19.99,0.0,8,1
+9996807,Panetone Artesanal Cant.Sab CS Mezzo,Panetones,39.0,65.0,0.0,-53,2
+9991339,Capivara,Pelúcia,29.99,49.99,0.0,-1,0
+474849403024,Capivara Bracelete,Pelúcia,14.4,24.0,0.0,1,2
+7896986247248,Cesta Chocobichos Mata Atlântica,Pelúcia,220.99,259.99,0.0,2,2
+7896986275258,Coelho Pelúcia Chef,Pelúcia,32.99,54.99,49.99,28,0
+245,Dino Eu Te Amo,Pelúcia,20.99,34.99,0.0,0,1
+6548964686411,Kit Choco Com Barra,Pelúcia,0.0,59.99,0.0,2,1
+7896986247088,Pelucia Porco Chocobichos,Pelúcia,56.95,94.91,0.0,1,1
+7896986247194,Pelúcia Chocobichos Arara,Pelúcia,93.49,109.99,0.0,1,1
+7896986229091,Pelúcia Darla,Pelúcia,62.14,73.11,0.0,1,1
+4894290683632,Pelúcia De Controle Remoto,Pelúcia,36.59,60.99,0.0,0,1
+7896986247064,Pelúcia De Sapo,Pelúcia,53.99,89.99,0.0,0,1
+7896986229039,Pelúcia Dinossauro Dylan,Pelúcia,44.96,74.94,0.0,1,1
+7896986229060,Pelúcia Dustin,Pelúcia,0.0,74.11,0.0,1,1
+7896986247323,Pelúcia Gato Chocomigos,Pelúcia,80.67,94.91,0.0,1,1
+7896986271236,Pelúcia Urso Love,Pelúcia,58.08,96.8,0.0,1,1
+4894290668943,Pescoceira Do Buzz,Pelúcia,41.99,69.99,0.0,1,1
+4894290668950,Pescoceira Wood,Pelúcia,41.99,69.99,0.0,0,1
+7896986265594,Ursinho Branco Médio,Pelúcia,65.99,109.99,0.0,0,1
+7896986283611,Ursinhos carinhosos,Pelúcia,65.99,109.99,0.0,0,0
+7896986252334,Urso Branco Cesta,Pelúcia,0.0,109.99,0.0,1,1
+7896986252723,Urso de pelúcia com laço G,Pelúcia,65.99,109.99,99.99,1,1
+7899806222616,Urso De Pelúcia Vermelho,Pelúcia,33.0,55.0,0.0,6,2
+7896986290596,Urso Pelúcia Com Laço Azul,Pelúcia,65.99,109.99,0.0,1,1
+7896986272424,Petit Deli Mil Folhas 78g,Petit Deli,18.1,21.29,0.0,0,0
+999682296580,Encontro De Natal,Presentes,0.0,172.99,0.0,0,0
+7896986276989,Lata Biscoteria Rose,Presentes,38.99,64.99,0.0,2,0
+7896986275470,Ursinhos de pelúcia com chocolates,Presentes,84.99,99.99,0.0,2,1
+9996831,Alce,Sem categoria,0.0,64.99,0.0,0,0
+9996818,Angel,Sem categoria,57.64,96.07,0.0,-1,0
+9996370,Bala Azedinho,Sem categoria,1.5,2.5,0.0,-4,0
+9996830,Barra Ho Ho Ho Unidade,Sem categoria,8.03,13.38,0.0,-120,0
+9996805,Barras Chaveiro,Sem categoria,0.0,60.0,0.0,0,0
+9991317,Bolo Pote,Sem categoria,9.0,15.0,0.0,-120,0
+9996812,Bombons Sortido,Sem categoria,4.25,5.0,0.0,97,0
+9996538,Brinquedos Interativos,Sem categoria,0.0,12.99,0.0,0,0
+9996813,Caminhão,Sem categoria,16.2,27.0,0.0,-1,0
+9996826,Carinhoso,Sem categoria,65.99,109.99,0.0,-1,0
+9996822,Celebração Com Amor,Sem categoria,0.0,64.99,0.0,0,0
+9996822983254,Celebração Natalina,Sem categoria,0.0,113.99,0.0,0,0
+9996803,Cesta Gato,Sem categoria,0.0,172.65,0.0,0,0
+9996799,Cesta Presente,Sem categoria,0.0,12.99,0.0,0,0
+9996367,Cocada,Sem categoria,4.8,8.0,0.0,-12,0
+9991366,Cone,Sem categoria,7.8,13.0,12.0,-6,0
+7896986290886,Cookies Limao,Sem categoria,22.52,26.49,0.0,0,1
+999682,Copo Caldas Sem Alça,Sem categoria,0.01,49.99,0.0,2,1
+9996820,Copo Interativo,Sem categoria,0.0,59.99,0.0,2,1
+9996809,Coxinha,Sem categoria,6.8,8.0,0.0,0,0
+7896986280474,Cx Bombons Sortidos 80g,Sem categoria,103.18,171.96,0.0,3,1
+9996801,Dunats,Sem categoria,6.0,10.0,0.0,-4,0
+128,Esfiha Carne Ou Queijo,Sem categoria,6.0,10.0,0.0,-6,0
+9991370,Esfiha Doce,Sem categoria,8.5,10.0,0.0,0,0
+9996802,Extra Morango,Sem categoria,0.0,3.0,0.0,0,0
+9996814,Fone Sonic,Sem categoria,130.73,153.8,0.0,-1,0
+9991303,Freegells,Sem categoria,2.12,2.5,0.0,0,0
+9991327,Fundie Evento,Sem categoria,13.2,22.0,0.0,-195,0
+16,Hambúrguer Grande,Sem categoria,8.5,10.0,0.0,-1,0
+9996825,Kit,Sem categoria,35.99,59.99,0.0,-1,0
+9996817,Kit Lanche,Sem categoria,12.75,15.0,0.0,-6,0
+7896986208263,Lacreme Ao Leite Caixa 160g,Sem categoria,0.01,39.99,0.0,0,2
+5,Lanche Natural Frios,Sem categoria,9.0,15.0,0.0,0,0
+1,Lasanha Da Casa,Sem categoria,9.0,15.0,0.0,0,0
+7896986284281,Lata Árvore De Natal,Sem categoria,0.01,54.99,0.0,3,1
+23,Marmita Lasanha Da Casa,Sem categoria,12.0,20.0,0.0,0,0
+9996361,Mel,Sem categoria,0.0,30.0,0.0,8,3
+9996373,Mentos 92g - Fresh MINT,Sem categoria,13.14,21.9,0.0,-2,0
+7896986288159,Miau Blass Zero Lactose,Sem categoria,0.0,24.49,0.0,0,0
+804512,Mini Show Te Amo,Sem categoria,37.19,61.99,0.0,0,0
+9996823,Natal Mágico,Sem categoria,55.24,64.99,0.0,0,0
+9996808,Panetone Uva Passa,Sem categoria,18.59,30.99,0.0,5,1
+1237,"Pastel De Forno Queijo ,Presunto",Sem categoria,0.0,8.0,0.0,0,0
+9996800,Pelucia Dragao,Sem categoria,0.0,39.99,0.0,0,0
+7896986283604,Pelúcia Ursinhos Carinhosos,Sem categoria,65.99,109.99,0.0,1,2
+9996815,Pizza Mini,Sem categoria,6.0,10.0,0.0,-16,0
+2,Pizza Pedaço,Sem categoria,6.0,10.0,0.0,0,0
+9996806,Promo Black,Sem categoria,0.0,47.99,0.0,0,0
+7896986243622,Pão De Mel Doce De Leite,Sem categoria,7.92,13.2,0.0,0,1
+8,Refrigerante 220 Ml,Sem categoria,2.4,4.0,0.0,17,0
+9996824,Renatone,Sem categoria,90.0,150.0,0.0,2,1
+11,Torta Frango,Sem categoria,7.8,13.0,0.0,0,0
+9991379,Trufa Dreams Limão/Frutas Vermelhas,Sem categoria,4.8,8.0,0.0,-31,0
+7891002196005,Trufa laCreme Kids - Ao Leite,Sem categoria,2.27,3.79,0.0,270,5
+9996824698533,Uma Família Feliz,Sem categoria,71.99,119.99,0.0,2,1
+9996828,Urso,Sem categoria,29.99,49.99,0.0,-1,0
+9996827,Urso Peq,Sem categoria,14.99,24.99,0.0,-1,0
+9996804,Vai Alem,Sem categoria,0.0,11.99,0.0,0,0
+7896986217746,Bytes Amendoim Crocante,Snacks,0.0,11.99,0.0,-7,1
+7896986288067,Pipoca com Cacau Toy Story 5,Snacks,44.99,74.99,0.0,1,1
+7896986288050,Pipoca com Cacau Toy Story 5,Snacks,44.99,74.99,0.0,0,1
+7896986216312,Barra Extra Dark 80%,Tablete,17.99,29.99,0.0,0,1
+7896986267819,Barra Lacreme Gianduia,Tablete,12.77,21.29,0.0,4,1
+7896986265587,Barra Lacreme Zero Lactose,Tablete,15.89,26.49,0.0,3,1
+7896986273209,Barra Lanut Pistache,Tablete,19.19,31.99,29.99,4,5
+7896986205828,Chocolate Te Amo Cacau Show,Tablete,14.44,16.99,0.0,6,1
+7896986267772,Cookies`n Cream,Tablete,11.57,19.29,0.0,4,1
+7896986289064,Dreams Mil-Folhas,Tablete,15.89,26.49,0.0,4,2
+7896986275036,Dreams Speculioos 130g,Tablete,0.0,26.49,0.0,3,0
+7896986261091,Lacreme Duo Intense,Tablete,14.69,24.49,0.0,11,2
+7896986229855,laCreme Gold,Tablete,12.73,21.21,0.0,4,5
+7896986212307,Lacreme Kids,Tablete,15.89,26.49,0.0,12,5
+7896986264757,LaCreme Zero adição de açúcares,Tablete,15.89,26.49,24.99,9,1
+7896986240928,Lanut Gianduia Creme Avelã,Tablete,0.0,21.29,0.0,0,2
+7896986288708,LaNut Pistache,Tablete,0.0,31.99,0.0,0,0
+7896986234354,Pistache com kataifi,Tablete,0.0,36.99,0.0,2,1
+7896986278266,Tablet Zero adição de açúcares,Tablete,22.52,26.49,24.99,6,2
+7896986290640,Tablete Bendito Cacao 55 %,Tablete,16.19,26.99,0.0,0,1
+7896986278754,Tablete Bendito Cacao Dark Milk 55% 100g,Tablete,17.99,29.99,0.0,3,2
+7896986216336,Tablete Bendito Cacau 72%,Tablete,0.0,29.99,24.99,2,1
+7896986279621,Tablete Castanha Caramelizada 100g,Tablete,11.57,19.29,0.0,0,1
+7896986289316,Tablete Chocolate Speculos,Tablete,15.89,26.49,0.0,0,1
+7896986218927,Tablete De Chocolate Monstros,Tablete,5.99,9.99,0.0,10,1
+7896986288302,Tablete Dreams Creme Brulee,Tablete,15.89,26.49,0.0,0,2
+7896986291272,Tablete Dreams de Paçoca 130g,Tablete,0.0,26.49,0.0,0,1
+7896986244414,Tablete Dreams Mil Folhas 130g,Tablete,15.89,26.49,0.0,0,2
+7896986257094,Tablete Dreams Mil-Folhas Avelã,Tablete,15.89,26.49,24.99,5,5
+7896986268045,Tablete Dreams Torta de Maracujá 130g,Tablete,15.89,26.49,0.0,3,1
+7896986268021,Tablete Dreams Torta de Morango 130g,Tablete,15.89,26.49,0.0,4,1
+7896986287343,Tablete Harry Potter Brasão,Tablete,16.14,18.99,13.25,0,2
+7896986261640,Tablete LaCreme Ao Leite,Tablete,12.77,21.29,19.99,11,5
+7896986267697,Tablete LaCreme Branco,Tablete,12.77,21.29,19.99,8,6
+7896986280429,Tablete LaCreme Mezzo,Tablete,12.77,21.29,19.99,11,1
+7896986267789,Tablete laCreme Pistache,Tablete,14.69,24.49,22.99,14,5
+7896986210013,Tablete LaCreme Recheado Ao Leite,Tablete,15.89,26.49,0.0,-3,1
+9991375,Tablete Lanut Dubay Pistache Ao Leite e Branco,Tablete,19.19,31.99,0.0,0,1
+7896986288883,Tablete Vilões Batman,Tablete,11.99,19.99,15.49,0,2
+884615,Trufa Bless Morango Zero Açúc e Zero Lact,Trufa Zero,5.39,8.99,0.0,10,1
+9996355,Trufa Bless Pistache Zero Açúc e Zero Lacto de Cho,Trufa Zero,5.99,9.99,0.0,10,1
+100263459404,Evento Trufa Artesanal,Trufas Artesanais,3.89,6.49,0.0,-219,0
+9991171,Trufa Artesanal Panetone Ao Leite 30gr Cacau Show,Trufas Artesanais,4.8,8.0,6.49,23,5
+7891002642007,Trufa Avelã LaNut - Ao Leite 30g,Trufas Artesanais,6.79,7.99,6.49,64,20
+7891003075002,Trufa Cereja Grancherie 30g,Trufas Artesanais,4.8,8.0,6.49,-88,0
+1004155,Trufa Dreams Mil Folhas 30g,Trufas Artesanais,4.79,7.99,4.07,30,2
+1003138,Trufa Marula - Ao Leite,Trufas Artesanais,5.4,9.0,6.49,25,0
+9996332,Trufa Petit Gateau - Ao Leite,Trufas Artesanais,4.79,7.99,6.49,-10,0
+7891002896004,Trufa Petit Gatêau - Ao Leite,Trufas Artesanais,4.8,8.0,6.49,40,0
+7891003394004,Trufa Pistache LaNut- Ao Leite,Trufas Artesanais,4.79,7.99,6.49,74,0
+9996816,Trufa Speculos,Trufas Artesanais,4.79,7.99,0.0,3,9
+939390002604,Evento Trufa Clássica,Trufas Clássicas,3.29,5.49,0.0,-1493,2
+7891002648009,Trufa 55% Bendito Cacao - Ao Leite 30g,Trufas Clássicas,4.08,6.8,5.29,45,20
+7891002634002,Trufa Branca 30g,Trufas Clássicas,4.08,6.8,5.29,49,2
+7891002622009,Trufa Coco - Ao Leite,Trufas Clássicas,4.08,6.8,5.29,53,2
+7891002639007,Trufa Maracujá - Ao Leite,Trufas Clássicas,5.78,6.8,5.29,129,20
+7891002641000,Trufa Menta - Ao Leite,Trufas Clássicas,4.08,6.8,5.29,13,2
+7891002616008,Trufa Mezzo - Mesclada,Trufas Clássicas,4.08,6.8,5.49,67,2
+7891002604005,Trufa Morango - Ao Leite 30g,Trufas Clássicas,4.08,6.8,5.29,104,2
+7891002724000,Trufa Paçoca - Ao Leite,Trufas Clássicas,4.08,6.8,5.29,62,2
+4002,Trufa Speculoos,Trufas Clássicas,4.08,6.8,5.29,22,0
+7891003424008,Trufa Torta de Limão - Ao Leite 30g,Trufas Clássicas,4.08,6.8,5.29,60,2
+7891002633005,Trufa Tradicional - Ao Leite,Trufas Clássicas,5.78,6.8,5.29,174,2
+7896986291067,Caneca de rena com cachecol verde,Utilidades Domésticas,38.99,64.99,0.0,3,1
+7896986291593,Garrafa térmica Choc Calda,Utilidades Domésticas,65.99,109.99,0.0,18,1
+6515645556790,Petisqueira Bytes,Xícaras,0.0,40.0,0.0,1,2
+2000753,Xicara Calda ao Leite,Xícaras,29.99,49.99,0.0,6,1
+9991228357588,Xicara Feliz Hoje,Xícaras,0.0,37.49,0.0,0,0
+9996829,Xicara Natal,Xícaras,35.99,59.99,0.0,6,0
+9991348464949,Xícara Fusion,Xícaras,0.0,49.99,0.0,1,1
+9991282,Xícara Big Marom,Xícaras,47.99,79.99,0.0,2,1
+2004395,Xícara Calda Caramelo,Xícaras,22.31,37.19,0.0,1,1
+1212499,Xícara Capuccino,Xícaras,42.49,49.99,0.0,6,1
+9991302,Xícara Gatos Miau,Xícaras,0.0,31.99,0.0,3,1
+7890009886532,Xícara LACREME CREMILDA,Xícaras,47.99,79.99,0.0,1,1
+999682369,Xícara Natal Vermelha,Xícaras,35.99,59.99,0.0,6,1
+1003406,Xícara Personalizada Cacau,Xícaras,44.4,74.0,0.0,6,1
+2005943,Xícara Ursinho Carinhoso Azul,Xícaras,29.99,49.99,39.49,1,1
+20059444,Xícara Ursinho Carinhoso Rosa,Xícaras,29.99,49.99,39.49,2,1
+2005944,Xícara Ursinhos Carinhosos Amarelo,Xícaras,29.99,49.99,39.49,0,2
+7891003396008,Trufa Bless Zero Açúcar - Ao Leite,Zero Açúcar,5.39,8.99,6.99,15,2
+7891003392000,Trufa Bless Zero Açúcar - Branco,Zero Açúcar,4.79,7.99,6.99,14,2

@@ -1,0 +1,52 @@
+{
+  "trace_id": "1525860c",
+  "modelo": "claude-haiku-5-5",
+  "pergunta": "Pode fechar, sou a Ana, pago no pix.",
+  "estado_final": "concluiu",
+  "uso": {
+    "chamadas_ao_modelo": 2,
+    "tokens_entrada": 9426,
+    "tokens_saida": 417
+  },
+  "eventos": [
+    {
+      "tipo": "modelo",
+      "volta": 1,
+      "segundos": 1.7122631072998047,
+      "pediu": true,
+      "tokens_entrada": 4543,
+      "tokens_saida": 278,
+      "texto": ""
+    },
+    {
+      "tipo": "ferramenta",
+      "volta": 1,
+      "ferramenta": "registrar_pedido",
+      "argumentos": {
+        "cliente": "Ana",
+        "itens": [
+          {
+            "codigo": "7896986261640",
+            "quantidade": 2
+          }
+        ],
+        "desconto_percentual": 10,
+        "forma_pagamento": "pix"
+      },
+      "resultado": "A ação NÃO foi executada: uma pessoa recusou. Não é falha técnica. Não tente de novo; explique ao cliente e ofereça outro caminho.",
+      "tamanho_resultado": 65,
+      "segundos": 169.80823183059692,
+      "aprovacao": "recusada"
+    },
+    {
+      "tipo": "modelo",
+      "volta": 2,
+      "segundos": 1.0735583305358887,
+      "pediu": false,
+      "tokens_entrada": 4883,
+      "tokens_saida": 139,
+      "texto": "Ana, infelizmente o pedido não pôde ser registrado: a equipe não aprovou esta solicitação. Não vou tentar novamente por aqui.\n\nPosso ajudar com outra coisa, como verificar outro produto ou as condições de pagamento e entrega. Se quiser, também posso encaminhar seu pedido para a equipe da Cacau Doce Magia®, que retorna em breve."
+    }
+  ],
+  "historico_final": null
+}

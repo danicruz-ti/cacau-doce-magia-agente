@@ -1,0 +1,23 @@
+{
+  "trace_id": "c25b5b69",
+  "modelo": "claude-haiku-5-5",
+  "pergunta": "Queria um orçamento de mesa de degustação para um evento na minha empresa, 200 pessoas.",
+  "estado_final": "concluiu",
+  "uso": {
+    "chamadas_ao_modelo": 1,
+    "tokens_entrada": 2601,
+    "tokens_saida": 33
+  },
+  "eventos": [
+    {
+      "tipo": "modelo",
+      "volta": 1,
+      "segundos": 0.551703929901123,
+      "pediu": false,
+      "tokens_entrada": 2601,
+      "tokens_saida": 33,
+      "texto": "Vou passar para a equipe da Cacau Doce Magia®, que retorna em breve."
+    }
+  ],
+  "historico_final": null
+}

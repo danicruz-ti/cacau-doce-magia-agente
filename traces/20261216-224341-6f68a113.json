@@ -1,0 +1,44 @@
+{
+  "trace_id": "6f68a113",
+  "modelo": "claude-haiku-5-5",
+  "pergunta": "Quais formas de pagamento vocês aceitam?",
+  "estado_final": "concluiu",
+  "uso": {
+    "chamadas_ao_modelo": 2,
+    "tokens_entrada": 6564,
+    "tokens_saida": 271
+  },
+  "eventos": [
+    {
+      "tipo": "modelo",
+      "volta": 1,
+      "segundos": 0.8628940582275391,
+      "pediu": true,
+      "tokens_entrada": 3001,
+      "tokens_saida": 59,
+      "texto": ""
+    },
+    {
+      "tipo": "ferramenta",
+      "volta": 1,
+      "ferramenta": "buscar_politicas",
+      "argumentos": {
+        "consulta": "formas de pagamento"
+      },
+      "resultado": "{\"trechos\": [{\"fonte\": \"Pagamento, Trocas e Validade › Formas de pagamento\", \"texto\": \"A Cacau Doce Magia® aceita Pix, cartão de débito, cartão de crédito e dinheiro. O Pix é a forma mais usada pelos clientes. Pedidos registrados pelo atendimento precisam ter uma dessas quatro formas de pagamento.\"}, {\"fonte\": \"Pagamento, Trocas e Validade › Pagamento na entrega e a prazo\", \"texto\": \"O pagamento normalmente é feito no ato da compra. Para clientes já cadastrados, a equipe pode combinar pagamento com vencimento em até 8 dias. [a confirmar] O atendimento não concede prazo: quem aprova é a equipe.\"}, {\"fonte\": \"Entrega e Retirada › Retirada\", \"texto\": \"O cliente pode retirar o pedido com a equipe da Cacau Doce Magia®, em horário combinado pelo WhatsApp, depois da confirmação do pagamento. [a confirmar: endereço e horários de retirada]\"}, {\"fonte\": \"Entrega e Retirada › Prazo de entrega\", \"texto\": \"Pedidos de produtos com estoque são entregues ou ficam disponíveis para retirada depois da confirmação do pagamento. [a confirmar: prazo em dias úteis] Kits e cestas personalizadas seguem o prazo de montagem.\"}]}",
+      "tamanho_resultado": 506,
+      "segundos": 0.2308971881866455,
+      "aprovacao": null
+    },
+    {
+      "tipo": "modelo",
+      "volta": 2,
+      "segundos": 1.3248908519744873,
+      "pediu": false,
+      "tokens_entrada": 3563,
+      "tokens_saida": 212,
+      "texto": "Aceitamos **Pix, cartão de débito, cartão de crédito e dinheiro**. O Pix é a forma mais usada pelos clientes. (Fonte: Pagamento, Trocas e Validade › Formas de pagamento)\n\nO pagamento normalmente é feito no ato da compra. Pagamento a prazo (com vencimento em até 8 dias) só para clientes já cadastrados, e a equipe é quem aprova. (Fonte: Pagamento, Trocas e Validade › Pagamento na entrega e a prazo) A equipe confirma esse ponto.\n\nQuer fazer um pedido?"
+    }
+  ],
+  "historico_final": null
+}
