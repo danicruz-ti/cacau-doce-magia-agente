@@ -10,7 +10,14 @@ O código usa Python e o SDK `anthropic`, sem framework, e é gerenciado com `uv
 
 ## Como rodar
 
+**Você vai precisar de:**
+* o [uv](https://docs.astral.sh/uv/getting-started/installation/) instalado. Ele instala a versão certa do Python sozinho;
+* uma chave da API da Anthropic, que você gera em [console.anthropic.com](https://console.anthropic.com), no menu API Keys. O uso da API é cobrado.
+* **Sem chave:** os testes de regra (`testes_sem_api`) rodam mesmo assim.
+
 ```bash
+git clone https://github.com/danicruz-ti/cacau-doce-magia-agente.git
+cd cacau-doce-magia-agente
 uv sync
 # copie o .env.exemplo para um arquivo chamado .env (Windows: copy .env.exemplo .env | Linux/macOS: cp .env.exemplo .env)
 # e coloque a sua chave da Anthropic depois de ANTHROPIC_API_KEY=
@@ -98,7 +105,7 @@ scripts/preparar_dados.py   gera dados/produtos.csv a partir da planilha do SCV
 
 ## Resultado da avaliação
 
-Os números da rodada final ficam em `avaliacao/resultados.md`. Cada rodada teve 21 execuções:
+Os números da rodada final ficam em `avaliacao/resultados.md`. Cada rodada teve 21 execuções. As três rodadas foram feitas com o custo real, antes da troca pelo custo simulado. Nenhum dos 7 casos depende do valor do custo: o bloqueio de 30% vem do desconto máximo. Por isso, os resultados valem para esta versão, e os 27 testes sem API passam com o custo simulado.
 
 | caso | 1ª rodada (16/12) | 2ª, após ajuste no prompt | final, com as regras reais (17/12) | voltas (máx, final) | tokens (média, final) |
 |---|---|---|---|---|---|
